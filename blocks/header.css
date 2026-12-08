@@ -1,0 +1,19 @@
+.header {
+  display: flex;
+  justify-content: center;
+  padding: 10px 0 92px;
+}
+
+.header__logo {
+  max-width: 300px;
+}
+
+@media (max-width: 544px) {
+  .header {
+    padding-bottom: 50px;
+  }
+
+  .header__logo {
+    max-width: 190px;
+  }
+}
