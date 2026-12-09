@@ -1,0 +1,33 @@
+.intro__title {
+  max-width: 830px;
+  margin: 0;
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.07;
+  color: #ffffff;
+}
+.intro__quote {
+  max-width: 738px;
+  margin: 40px 0 0;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.42;
+  color: #ffffff;
+}
+.intro__author {
+  max-width: 732px;
+  margin: 10px 0 0;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.42;
+  text-align: right;
+  color: #ffffff;
+}
+.intro__text {
+  max-width: 722px;
+  margin: 30px 0 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.63;
+  color: #ffffff;
+}
