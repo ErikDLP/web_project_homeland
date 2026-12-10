@@ -34,3 +34,47 @@
   line-height: 1.63;
   color: #ffffff;
 }
+
+@media (max-width: 1024px) {
+  .intro {
+    padding: 90px 24px 0;
+  }
+
+    .intro__title {
+  max-width: 707px;
+  font-size: 45px;
+  line-height: 1.09;
+
+  }
+
+  .intro__quote {
+    margin-top: 50px;
+  }
+
+  .intro__author {
+    margin-top: 0;
+  }
+
+  .intro__text {
+    margin-top: 32px;
+  }
+}
+
+@media (max-width: 544px) {
+  .intro {
+    padding: 64px 16px 0;
+  }
+
+  .intro__title {
+    font-size: 32px;
+  }
+
+  .intro__quote {
+    margin-top: 40px;
+    line-height: 1.25;
+  }
+
+  .intro__author {
+    margin-top: 10px;
+  }
+}
