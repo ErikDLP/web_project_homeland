@@ -47,8 +47,9 @@
   }
 
   .lead__subtitle {
-    max-width: 290px;
+    max-width: 288px;
+    margin: 16px 0 40px;
     font-size: 16px;
-    margin: 32px 0 0;
+    line-height: 1.25;
   }
 }
