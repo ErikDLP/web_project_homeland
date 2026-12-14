@@ -12,9 +12,23 @@
 .places__item {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto 1fr ;
   column-gap: 40px;
 }
 
 .places__image {
   width: 100%;
+}
+.places__description {
+ grid-row:2 / 4;
+ grid-column: 2;
+ }
+.places__link {
+  justify-self:start;
+align-self: start;
+padding: 13px 20px;
+border-radius: 4px;
+background: linear-gradient(90deg, #0278fe 0%, #003a7b 99.98%);
+color: #fff;
+
 }
