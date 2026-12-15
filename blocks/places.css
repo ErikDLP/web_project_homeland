@@ -14,7 +14,7 @@
 
 .places__item {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 460px 484px;
   grid-template-rows: auto auto 1fr;
   column-gap: 40px;
   row-gap: 48px;
@@ -51,7 +51,7 @@
   opacity: 0.5;
 }
 .places__label {
-  margin: 0;
+  margin: 0 0 8px;
   font-size: 12px;
   line-height: 1;
   letter-spacing: 1.44px;
