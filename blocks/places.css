@@ -4,6 +4,9 @@
 }
 
 .places__list {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -23,6 +26,9 @@
 .places__description {
   grid-row: 2 / 4;
   grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
 }
 .places__link {
   justify-self: start;
@@ -40,4 +46,33 @@
 }
 .places__link:hover {
   background: linear-gradient(90deg, #0278fe40 0%, #003a7b40 99.98%);
+}
+.places__image:hover {
+  opacity: 0.5;
+}
+.places__label {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 1.44px;
+  text-transform: uppercase;
+  color: #aaa;
+}
+.places__title {
+  margin: 0;
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1.06;
+}
+
+.places__artist {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.22;
+}
+
+.places__text {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.63;
 }
