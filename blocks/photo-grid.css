@@ -1,8 +1,3 @@
-.photo-grid {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
 .photo-grid__list {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -29,5 +24,9 @@
 @media screen and (max-width: 544px) {
   .photo-grid__list {
     grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .photo-grid {
+    padding: 38px 16px 62px;
   }
 }
