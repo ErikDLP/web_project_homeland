@@ -79,3 +79,53 @@
 .places__info {
   align-self: end;
 }
+@media (max-width: 768px) {
+  .places__item {
+    grid-template-columns: 340px 352px;
+    column-gap: 28px;
+  }
+  .places {
+    margin: 0 24px;
+  }
+  .places__title {
+    font-size: 42px;
+    line-height: 1.1;
+  }
+  .places__text {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 320px) {
+  .places__item {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+  .places {
+    margin: 0;
+  }
+  .places__title {
+    font-size: 32px;
+    line-height: 1.09;
+  }
+  .places__description {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .places__title,
+  .places__info,
+  .places__description {
+    padding: 0 16px;
+  }
+  .places_list {
+    gap: 50px;
+  }
+  .places__link {
+    justify-self: stretch;
+    font-size: 14px;
+    line-height: 1;
+    padding: 17px 0;
+    margin: 0 16px;
+    text-align: center;
+  }
+}
