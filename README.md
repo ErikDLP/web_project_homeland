@@ -10,7 +10,7 @@ tablet y móvil (1280px, 768px y 320px), y está basada en un diseño de Figma.
 ## Tecnologías y técnicas utilizadas
 
 - HTML5 semántico
-- CSS3 con Flexbox
+- CSS3 con Flexbox y Grid
 - Media queries para diseño responsivo (puntos de ruptura en 544px y 1024px)
 - Metodología BEM con estructura de archivos Flat
 - Fuente Inter conectada localmente con @font-face
