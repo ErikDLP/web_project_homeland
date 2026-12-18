@@ -79,7 +79,7 @@
 .places__info {
   align-self: end;
 }
-@media (max-width: 1024px) {
+@media (max-width: 1023px) {
   .places__item {
     grid-template-columns: 340px 1fr;
     column-gap: 28px;
@@ -96,7 +96,7 @@
   }
 }
 
-@media (max-width: 544px) {
+@media (max-width: 767px) {
   .places__item {
     grid-template-columns: 1fr;
     row-gap: 30px;

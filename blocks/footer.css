@@ -12,12 +12,12 @@
   text-align: center;
   color: #ffffff;
 }
-@media (max-width: 1024px) {
+@media (max-width: 1023px) {
   .footer {
     padding: 88px 0 24px;
   }
 }
-@media (max-width: 544px) {
+@media (max-width: 767px) {
   .footer {
     padding-top: 64px;
   }

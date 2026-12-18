@@ -35,16 +35,15 @@
   color: #ffffff;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1023px) {
   .intro {
     padding: 90px 24px 0;
   }
 
-    .intro__title {
-  max-width: 707px;
-  font-size: 45px;
-  line-height: 1.09;
-
+  .intro__title {
+    max-width: 707px;
+    font-size: 45px;
+    line-height: 1.09;
   }
 
   .intro__quote {
@@ -60,7 +59,7 @@
   }
 }
 
-@media (max-width: 544px) {
+@media (max-width: 767px) {
   .intro {
     padding: 64px 16px 0;
   }
